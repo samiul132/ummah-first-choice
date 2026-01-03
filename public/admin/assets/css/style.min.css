@@ -1,0 +1,23 @@
+table.dataTable.nowrap th,
+table.dataTable.nowrap td {
+    white-space: normal !important;
+}
+.dataTables_wrapper {
+    overflow-x: auto; 
+    
+    -ms-overflow-style: none;  
+    scrollbar-width: none;    
+}
+.dataTables_wrapper::-webkit-scrollbar {
+    display: none; 
+}
+
+.simplebar-wrapper {
+    overflow-y: auto;
+
+    -ms-overflow-style: none;  
+    scrollbar-width: none;     
+}
+.simplebar-wrapper::-webkit-scrollbar {
+    display: none; 
+}
